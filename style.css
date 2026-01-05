@@ -132,3 +132,19 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+/* COMMON BOX FOR ALL SECTIONS */
+.box {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* GRID FOR MULTIPLE BOXES */
+.box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
